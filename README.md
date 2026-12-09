@@ -2,6 +2,11 @@
 
 Una tienda de maquillaje online con una estética romántica en tonos rosas. Proyecto estático construido con HTML, CSS y JavaScript, sin dependencias de compilación.
 
+## 🌐 Demo
+
+- **Sitio publicado:** https://bellabeauty-ximena.netlify.app
+- **Repositorio:** https://github.com/ximenasilvaandrade0230-jpg/bellabeauty
+
 ## ✨ Características
 
 - Diseño responsive (escritorio, tablet y móvil) con tipografía editorial Cormorant Garamond + Jost.
